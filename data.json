@@ -1,14 +1,14 @@
 {
  "latest": {
-  "week": "2026-11-20",
-  "released": "2026-11-25",
+  "week": "2026-11-27",
+  "released": "2026-12-03",
   "net_change": -24,
-  "normal_change": -24,
-  "surprise": 0,
-  "level_vs_normal_pct": 2.1,
+  "normal_change": -40,
+  "surprise": -16,
+  "level_vs_normal_pct": 2.6,
   "basis": "weekly",
-  "bias": "Neutral",
-  "updated_utc": "2026-11-25 22:51"
+  "bias": "Bearish",
+  "updated_utc": "2026-12-03 16:09"
  },
  "history": [
   {
@@ -39,6 +39,11 @@
   {
    "week": "2026-11-20",
    "avg5": 3778,
+   "net_change": -24
+  },
+  {
+   "week": "2026-11-27",
+   "avg5": 3738,
    "net_change": -24
   }
  ]
