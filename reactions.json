@@ -76,6 +76,17 @@
    "m60": 1.35,
    "swing": 1.18,
    "match": false
+  },
+  {
+   "week": "2026-12-04",
+   "released": "2026-12-10",
+   "bias": "Bearish",
+   "basis": "weekly",
+   "m5": 0.44,
+   "m15": 1.18,
+   "m60": 0.44,
+   "swing": 1.79,
+   "match": false
   }
  ]
 }
